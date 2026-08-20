@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --heading-color: #3F7D4C;      /* Light Green — matches your spec, editable in Settings */
+  --heading-color-light: #E8F5E9;
+}
+
+body {
+  @apply bg-surfaceMuted text-ink font-body;
+}
+
+h1, h2, h3, .section-heading {
+  @apply font-display font-bold;
+  color: var(--heading-color);
+}
+
+.card {
+  @apply bg-surface rounded-card shadow-sm border border-gray-100 p-5;
+}
+
+.badge-due {
+  @apply bg-dueYellow text-ink px-2 py-1 rounded-md text-sm font-semibold;
+}
+
+.badge-china-pending {
+  @apply bg-chinaDarkYellow text-white px-2 py-1 rounded-md text-sm font-semibold;
+}
+
+.badge-unpaid {
+  @apply bg-red-100 text-red-700 px-2 py-1 rounded-md text-xs font-semibold;
+}
+
+.badge-paid {
+  @apply bg-green-100 text-green-700 px-2 py-1 rounded-md text-xs font-semibold;
+}
+
+.input {
+  @apply w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-heading;
+}
